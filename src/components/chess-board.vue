@@ -2,10 +2,10 @@
   <div class="flex flex-col items-center gap-6 w-full max-w-5xl">
 
     <!-- Turn Indicator & Status -->
-    <div class="flex items-center gap-4">
+    <div class="flex items-center gap-2 sm:gap-4">
       <!-- Player indicator -->
       <div
-        class="flex items-center gap-2 px-4 py-2 rounded-lg transition-all duration-300"
+        class="flex items-center gap-2 px-2 sm:px-4 py-2 rounded-lg transition-all duration-300"
         :class="chess.turn() === 'w' && !isThinking ? 'bg-amber-500/20 ring-2 ring-amber-400' : 'bg-slate-800/50'"
       >
         <span class="text-2xl">♔</span>
@@ -14,7 +14,7 @@
 
       <!-- Status badge -->
       <div
-        class="px-4 py-2 rounded-lg font-medium text-center min-w-[140px]"
+        class="px-2 sm:px-4 py-2 rounded-lg font-medium text-center sm:min-w-[140px]"
         :class="statusBadgeClass"
       >
         {{ statusMessage }}
@@ -22,7 +22,7 @@
 
       <!-- Stockfish indicator -->
       <div
-        class="flex items-center gap-2 px-4 py-2 rounded-lg transition-all duration-300"
+        class="flex items-center gap-2 px-2 sm:px-4 py-2 rounded-lg transition-all duration-300"
         :class="chess.turn() === 'b' || isThinking ? 'bg-amber-500/20 ring-2 ring-amber-400' : 'bg-slate-800/50'"
       >
         <span class="text-slate-300 font-medium">Stockfish</span>
