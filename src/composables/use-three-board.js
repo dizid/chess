@@ -482,7 +482,7 @@ export function useThreeBoard() {
 
     // Camera — 45 degree angle looking at board center
     camera = new THREE.PerspectiveCamera(45, width / height, 0.1, 100)
-    camera.position.set(0, 8, 7)
+    camera.position.set(0, 10.5, 9.2) // far enough that the corner squares are in view
     camera.lookAt(0, 0, 0)
 
     // OrbitControls
